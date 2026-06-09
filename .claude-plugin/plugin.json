@@ -1,0 +1,12 @@
+{
+  "name": "agent-portfolio",
+  "version": "0.1.0",
+  "description": "How I drive AI agents — generate a shareable, redacted portfolio of how you work with coding harnesses (doubles as a self-improvement mirror)",
+  "author": {
+    "name": "Ofek Seroussi"
+  },
+  "homepage": "https://github.com/oksr/agent-portfolio",
+  "repository": "https://github.com/oksr/agent-portfolio",
+  "license": "MIT",
+  "keywords": ["portfolio", "agents", "claude-code", "harness", "evidence"]
+}

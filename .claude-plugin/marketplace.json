@@ -1,0 +1,18 @@
+{
+  "name": "agent-portfolio",
+  "owner": {
+    "name": "Ofek Seroussi"
+  },
+  "metadata": {
+    "description": "How I drive AI agents — a redacted portfolio of how you work with coding harnesses",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-portfolio",
+      "source": "./",
+      "description": "Generate a shareable, redacted portfolio of how you drive AI coding agents — evidence-first, and an honest mirror to get sharper.",
+      "version": "0.1.0"
+    }
+  ]
+}

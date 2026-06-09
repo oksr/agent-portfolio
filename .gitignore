@@ -1,0 +1,15 @@
+.DS_Store
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+.claude/
+.agents/
+
+# Local-only working files — not shipped to users
+PLAN-*.md
+internal-docs/
+
+# Portfolio output — may contain un-redacted secrets; never commit
+portfolio-output.json
+portfolio-*.json
